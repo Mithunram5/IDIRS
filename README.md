@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://img.icons8.com/color/144/null/protect.png" alt="IDIRS Logo" width="100"/>
+  <!-- <img src="https://img.icons8.com/color/144/null/protect.png" alt="IDIRS Logo" width="100"/> -->
   <h1>🛡️ AI Integrated Disaster Intelligence & Response System (IDIRS)</h1>
   <p><em>Predict disasters early and coordinate rescue automatically</em></p>
 
   <p>
-    <strong><a href="#live-demo">Live Demo</a></strong> · 
-    <strong><a href="#project-video">Project Video</a></strong>
+    <strong><a href="https://idirs.vercel.app">Live Demo</a></strong> · 
+    <strong><a href="https://drive.google.com/file/d/1iVmy7bW-N2n6Ogai7A68cqEs-ersScQG/view?usp=sharing">Project Video</a></strong>
   </p>
 
   <p>
@@ -15,6 +15,7 @@
     <img src="https://img.shields.io/badge/Machine_Learning-Scikit_Learn-orange" alt="Machine Learning">
   </p>
 </div>
+Note: This project is proprietary and is not open source. Unauthorized copying, modification, or distribution of this software is strictly prohibited.
 
 ---
 
@@ -34,8 +35,8 @@ By integrating prediction and response capabilities, the platform enables author
 
 ## 🌐 Live Demo & Video
 
-- **Live Application:** [Insert Live Link Here]
-- **Project Explanation Video:** [Insert YouTube/Vimeo Link Here]
+- **Live Application:** [[Live Link Here]](https://idirs.vercel.app/)
+- **Project Explanation Video:** [[Link Here]](https://drive.google.com/file/d/1iVmy7bW-N2n6Ogai7A68cqEs-ersScQG/view?usp=sharing)
 
 ---
 
@@ -99,6 +100,7 @@ python app.py
 
 ---
 
-## 🛡️ Hackathon Submission
+## 🔒 License & Legal
 
-Developed for **India Innovates 2026**. This application provides a scalable, modern approach to state and national-level disaster management and public safety.
+Copyright © 2026 Mithunram. All rights reserved.
+This software and its documentation are the confidential and proprietary information of Mithunram.
